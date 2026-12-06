@@ -84,3 +84,31 @@ console.log(`Number is ${output}`);
 
 output = isEvenOdd(9258274);
 console.log(`Number is ${output}`);
+
+// Q5. Practical coding
+
+// Write a function called checkNumber() that:
+// - Accepts a number.
+// - Returns "Positive" if greater than zero.
+// - Returns "Negative" if less than zero.
+// - Returns "Zero" if equal to zero.
+// Call it with 10, -5, and 0, and print all three results.
+
+function checkNumber(num) {
+  if (num > 0) {
+    return "Positive";
+  } else if (num < 0) {
+    return "Negative";
+  } else {
+    return "Zero";
+  }
+}
+
+let checking = checkNumber(12);
+console.log(`Number is ${checking}`);
+
+checking = checkNumber(-21);
+console.log(`Number is ${checking}`);
+
+checking = checkNumber(0);
+console.log(`Number is ${checking}`);
