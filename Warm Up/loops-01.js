@@ -59,8 +59,9 @@ const numbers = [12, 7, 18, 5, 20, 9, 2];
 let counter = 0;
 
 for (let i = 0; i < numbers.length; i++) {
+  console.log(numbers[i]);
   if (numbers[i] % 2 === 0) {
-    console.log(numbers[i]);
+    console.log(numbers[i] + " is even");
     counter++;
   }
 }
