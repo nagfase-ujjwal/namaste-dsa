@@ -1,0 +1,51 @@
+// For Loops:-
+
+// Print Hello World onto console 5 times
+for (i = 0; i <= 4; i++) {
+  console.log("Hello World");
+}
+
+for (i = 2; i < 9; i = i + 3) {
+  console.log(`HW + ${i + 2}`);
+}
+
+// Decrement Update
+for (i = 5; i > 0; i--) {
+  console.log(`HW - ${i}`);
+}
+
+// Infinite Loop
+// for (i = 1; i > 0; i++) {
+//   console.log(i);
+// }
+
+// Call a function inside for loop
+function greet(name) {
+  console.log(`Namaste ${name}`);
+}
+for (i = 0; i < 10; i++) {
+  greet("Ujjwal");
+}
+
+// Printing all elements present inside an array
+// Print all the even numbers within the array
+
+let arr = [34, 3, 44, 9, 2, 4];
+
+for (i = 0; i < arr.length; i++) {
+  console.log(arr[i]);
+  if (arr[i] % 2 === 0) {
+    console.log(`${arr[i]} is even`);
+  } else {
+    console.log(`${arr[i]} is odd`);
+  }
+}
+
+// ------------------------------------------------------------------
+
+// While Loop:-
+let x = 0;
+while (x < 5) {
+  console.log(`${x} + While Loop`);
+  x++;
+}
