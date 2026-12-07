@@ -49,3 +49,19 @@ while (x < 5) {
   console.log(`${x} + While Loop`);
   x++;
 }
+
+// Write a for loop that:
+// 1. Prints every number.
+// 2. Prints only the even numbers.
+// 3. Counts how many even numbers are present.
+// 4. Prints the final count after the loop.
+const numbers = [12, 7, 18, 5, 20, 9, 2];
+let counter = 0;
+
+for (let i = 0; i < numbers.length; i++) {
+  if (arr[i] % 2 === 0) {
+    console.log(arr[i]);
+    counter++;
+  }
+}
+console.log("Total even numbers within the array:" + counter);
