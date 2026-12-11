@@ -32,12 +32,4 @@ Progress is updated as I work through the course; the checklist is not intended 
 - Understand the logic behind each implementation rather than only collecting code.
 - Track learning progress and prepare for technical interviews.
 
-## Course attribution
-
-The learning material is based on the **Namaste DSA** course by **Akshay Saini / NamasteDev**. This repository is independently maintained for personal learning and is not affiliated with, endorsed by, or an official repository of NamasteDev.
-
-Course content, branding, and related intellectual property belong to their respective owners. This repository contains my own practice code and notes, not reproduced course videos or paid course materials.
-
----
-
 I’ll keep updating this repository as I complete more lessons and exercises.
