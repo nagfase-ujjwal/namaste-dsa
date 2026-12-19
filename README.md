@@ -16,8 +16,20 @@ The repository will grow gradually. A section or topic should not be considered 
 
 ## Current progress
 
-- [x] Warm Up — Programming 101
+### Warm Up
+
+- [x] Episode 01 — Programming 101
+- [x] Episode 02 — Functions and If-Else
+- [x] Episode 03 — Loops 01
+- [x] Episode 04 — Loops 02
+- [x] Episode 05 — Second Largest
+- [x] Episode 06 — Loop In Loop
+- [x] Episode 07 — Star Pattern
+- [x] Episode 08 — Count Digits
 - [ ] Remaining Warm Up episodes
+
+### Upcoming sections
+
 - [ ] Arrays
 - [ ] Recursion
 - [ ] Searching and Sorting
