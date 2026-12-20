@@ -31,7 +31,7 @@ The repository will grow gradually. A section or topic should not be considered 
 
 ### Time & Space Complexity
 
-- [ ] Episode 01 — Time & Space Complexity (1.5 hours)
+- [ ] Episode 01 — Time & Space Complexity
 
 ### Upcoming sections
 
