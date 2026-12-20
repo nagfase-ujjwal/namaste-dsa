@@ -26,7 +26,12 @@ The repository will grow gradually. A section or topic should not be considered 
 - [x] Episode 06 — Loop In Loop
 - [x] Episode 07 — Star Pattern
 - [x] Episode 08 — Count Digits
-- [ ] Remaining Warm Up episodes
+- [x] Episode 09 — Palindrome
+- [x] Episode 10 — Reverse Integer
+
+### Time & Space Complexity
+
+- [ ] Episode 01 — Time & Space Complexity
 
 ### Upcoming sections
 
