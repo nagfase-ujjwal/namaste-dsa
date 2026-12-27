@@ -40,3 +40,4 @@ console.log(analyzeNumbers([-10, -5, -20]));
 console.log(analyzeNumbers([5, 5, 5]));
 console.log(analyzeNumbers([0]));
 console.log(analyzeNumbers([]));
+console.log(analyzeNumbers([-5, -10, -3, -3, -8]));
