@@ -283,6 +283,103 @@ O(1) < O(log n) < O(n) < O(n log n) < O(n²) < O(n³) < O(2ⁿ) < O(n!)
 
 ---
 
+## Graph of common time complexities
+
+The graphs below compare how quickly the operation count grows as `n` increases.
+
+When all curves are shown on the same scale, very fast curves such as `O(n!)` make the slower curves almost flat. Therefore, the graphs are grouped by growth speed so every curve is easy to read.
+
+### Constant, logarithmic, linear, and linearithmic growth
+
+```mermaid
+xychart-beta
+    title "Slow-growth curves"
+    x-axis "Input size (n)" [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+    y-axis "Operations" 0 --> 40
+    line [1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+    line [0, 1, 1.58, 2, 2.32, 2.58, 2.81, 3, 3.17, 3.32]
+    line [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+    line [0, 2, 4.75, 8, 11.61, 15.51, 19.65, 24, 28.53, 33.22]
+```
+
+The approximate values are:
+
+| n | `O(1)` | `O(log n)` | `O(n)` | `O(n log n)` |
+| ---: | ---: | ---: | ---: | ---: |
+| 1 | 1 | 0 | 1 | 0 |
+| 2 | 1 | 1 | 2 | 2 |
+| 5 | 1 | 2.32 | 5 | 11.61 |
+| 10 | 1 | 3.32 | 10 | 33.22 |
+
+As expected:
+
+- `O(1)` remains constant.
+- `O(log n)` grows very slowly.
+- `O(n)` grows directly with the input.
+- `O(n log n)` grows slightly faster than `O(n)`.
+
+### Quadratic and cubic growth
+
+```mermaid
+xychart-beta
+    title "Polynomial growth"
+    x-axis "Input size (n)" [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+    y-axis "Operations" 0 --> 1000
+    line [1, 4, 9, 16, 25, 36, 49, 64, 81, 100]
+    line [1, 8, 27, 64, 125, 216, 343, 512, 729, 1000]
+```
+
+| n | `O(n²)` | `O(n³)` |
+| ---: | ---: | ---: |
+| 1 | 1 | 1 |
+| 2 | 4 | 8 |
+| 5 | 25 | 125 |
+| 10 | 100 | 1000 |
+
+These curves rise much faster than linear growth. When `n` doubles, a quadratic algorithm can become roughly four times slower, while a cubic algorithm can become roughly eight times slower.
+
+### Exponential growth: `O(2ⁿ)`
+
+```mermaid
+xychart-beta
+    title "Exponential growth"
+    x-axis "Input size (n)" [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+    y-axis "Operations" 0 --> 1024
+    line [2, 4, 8, 16, 32, 64, 128, 256, 512, 1024]
+```
+
+Every increase of `1` in `n` approximately doubles the number of operations.
+
+### Factorial growth: `O(n!)`
+
+```mermaid
+xychart-beta
+    title "Factorial growth"
+    x-axis "Input size (n)" [1, 2, 3, 4, 5, 6, 7, 8]
+    y-axis "Operations" 0 --> 40320
+    line [1, 2, 6, 24, 120, 720, 5040, 40320]
+```
+
+Factorial growth becomes unusable much faster than polynomial or exponential growth:
+
+| n | `n!` |
+| ---: | ---: |
+| 5 | 120 |
+| 6 | 720 |
+| 7 | 5040 |
+| 8 | 40320 |
+
+### Overall growth comparison
+
+```text
+O(1) < O(log n) < O(n) < O(n log n) < O(n²) < O(n³) < O(2ⁿ) < O(n!)
+
+Best / fastest-growing cost     ->     Worst / slowest-growing cost
+Least operations for large n    ->     Most operations for large n
+```
+
+---
+
 ## Quick identification guide
 
 | Code pattern                               | Typical complexity |
